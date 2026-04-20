@@ -1,0 +1,21 @@
+[project]
+name = "lab2-langchain"
+version = "0.1.0"
+description = "RAG system with LangChain"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "python-multipart>=0.0.9",
+    "python-dotenv>=1.0.0",
+    "langchain>=0.3.0",
+    "langchain-core>=0.3.0",
+    "langchain-community>=0.3.0",
+    "langchain-chroma>=0.2.0",
+    "langchain-huggingface>=0.1.0",
+    "langchain-text-splitters>=0.3.0",
+    "pypdf>=4.0.0",
+    "sentence-transformers>=5.4.1",
+    "langchain-ollama>=1.1.0",
+]
